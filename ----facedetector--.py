@@ -1,4 +1,4 @@
-
+#cv2 must be preinstalled
 import cv2 as cv
 import numpy as np
  
@@ -18,4 +18,5 @@ for x,y,w,h in face:
 cv.imshow("face found",img)
 
 cv.waitKey(0)
+
 
