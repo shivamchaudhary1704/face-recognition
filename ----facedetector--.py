@@ -1,3 +1,4 @@
+#importing imp lib
 import cv2 as cv
 import numpy as np
  
@@ -15,4 +16,5 @@ for x,y,w,h in face:
     cv.rectangle(img,(x,y),(x+w,y+h),(0,255,0),thickness=2)
 
 cv.imshow("face found",img)
+
 cv.waitKey(0)
