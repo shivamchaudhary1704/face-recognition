@@ -1,5 +1,6 @@
 import cv2 as cv
 import numpy as np
+#imp
 blank=np.zeros((500,500,3),dtype="uint8")
 cv.imshow("blank",blank)
 
@@ -22,5 +23,6 @@ cv.imshow("circle",blank)
 #text
 cv.putText(blank,"hello",(0,250),cv.FONT_HERSHEY_TRIPLEX,1.0,(0,0,255),thickness=1)
 cv.imshow("text",blank)
+
 
 cv.waitKey(0)  
